@@ -1,3 +1,6 @@
+/* Góc Phím Chuột - kiểu của trang chủ */
+
+/* ===== Bộ nhận diện (giữ nguyên) ===== */
 * {
   box-sizing: border-box;
 }
@@ -85,11 +88,14 @@ h1 {
   text-align: center;
 }
 
+/* ===== Bố cục ưu tiên điện thoại trước ===== */
+/* Ảnh co theo hộp chứa, giữ tỷ lệ */
 img {
   max-width: 100%;
   height: auto;
 }
 
+/* Điện thoại (quy tắc gốc): phần đầu trang và điều hướng xếp dọc, vùng chạm từ 44 px */
 .site-header {
   display: flex;
   flex-direction: column;
@@ -129,6 +135,7 @@ img {
   background-color: #ffb020;
 }
 
+/* Điện thoại (quy tắc gốc): khung lọc ẩn, lưới một cột, nút Thêm vào giỏ */
 main {
   padding: 16px;
 }
@@ -166,6 +173,8 @@ main {
   background-color: #1d4ed8;
 }
 
+
+/* Máy tính bảng (từ 768 px): lề rộng hơn, lưới hai cột */
 @media (min-width: 768px) {
   .site-header {
     padding: 12px 32px;
